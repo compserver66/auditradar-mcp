@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "auditradar-mcp"
+version = "1.0.0"
+description = "Official zero-dependency Model Context Protocol (MCP) server for AuditRadar — scan websites, vibe-coded apps, GitHub repos, and live CISA KEV / EPSS / FSTEC BDU threats directly from Cursor, Claude Desktop, and Windsurf."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+keywords = ["mcp", "security", "audit", "vibe-coding", "cursor", "claude", "supabase", "cve", "kev", "epss"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Security",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://auditradar.io"
+Documentation = "https://auditradar.io/mcp"
+Repository = "https://github.com/compserver66/auditradar-mcp"
+
+[project.scripts]
+auditradar-mcp = "auditradar_mcp.server:main"
+
+[tool.setuptools.packages.find]
+include = ["auditradar_mcp*"]
