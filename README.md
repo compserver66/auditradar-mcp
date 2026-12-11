@@ -1,6 +1,7 @@
 # AuditRadar MCP Server
 
 [![Verified by AuditRadar](https://auditradar.io/badge/auditradar.io.svg)](https://auditradar.io)
+[![AuditRadar MCP server](https://glama.ai/mcp/servers/compserver66/auditradar-mcp/badges/score.svg)](https://glama.ai/mcp/servers/compserver66/auditradar-mcp)
 
 Official **zero-dependency** Model Context Protocol (MCP) server for **[AuditRadar](https://auditradar.io)** (`https://auditradar.io` / `https://auditradar.ru`).
 
@@ -8,6 +9,7 @@ Let **Cursor**, **Claude Desktop**, **Claude Code**, or **Windsurf** autonomousl
 
 - **Live Demo Full Report:** [View Interactive Demo (EN)](https://auditradar.io/demo-report?lang=en) · [Пример отчёта (RU)](https://auditradar.ru/demo-report?lang=ru)
 - **MCP Setup Guide:** [auditradar.io/mcp](https://auditradar.io/mcp)
+- **Glama Registry Listing:** [glama.ai/mcp/servers/compserver66/auditradar-mcp](https://glama.ai/mcp/servers/compserver66/auditradar-mcp) — inspect tools, quality score, and test online with MCP Inspector
 
 ## Exposed MCP Tools
 
