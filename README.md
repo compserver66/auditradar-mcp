@@ -59,7 +59,7 @@ pip install git+https://github.com/compserver66/auditradar-mcp.git
 
 - **Free express scans** require no API key or subscription.
 - Uploaded archives, files (including private zero-execution `.exe`/`.apk`/`.ps1` static analysis via [auditradar.io/check-exe](https://auditradar.io/check-exe)), and repo snapshots are **never published publicly** and are deleted immediately after scanning.
-- Full deep AI audits with 1-click Copy-All Fix Prompts & `.cursor/rules` export: **$4 one-time** (`250 ₽` on [auditradar.ru](https://auditradar.ru)).
+- Full deep AI audits with 1-click Copy-All Fix Prompts & `.cursor/rules` export: **$5 one-time** (`250 ₽` on [auditradar.ru](https://auditradar.ru)).
 
 ## License
 
