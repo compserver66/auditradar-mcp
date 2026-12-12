@@ -16,6 +16,18 @@ jobs:
           python-version: "3.12"
       - name: Install package
         run: pip install -e .
-      - name: Smoke test MCP initialize and tools/list
+      - name: Smoke test MCP initialize & tools/list
         run: |
-          python -c "from auditradar_mcp.server import handle_rpc; r=handle_rpc({'jsonrpc':'2.0','id':1,'method':'tools/list','params':{}}); assert len(r['result']['tools'])>=4; print('CI_OK', len(r['result']['tools']))"
+          python - <<'PY'
+          import json
+          from auditradar_mcp.server import handle_rpc
+          init = handle_rpc({"jsonrpc": "2.0", "id": 1, "method": "initialize", "params": {}})
+          assert init["result"]["serverInfo"]["name"] == "auditradar-mcp"
+          assert init["result"]["serverInfo"]["version"] == "1.1.0"
+          assert handle_rpc({"jsonrpc": "2.0", "id": 9, "method": "ping", "params": {}})["result"] == {}
+          tools = handle_rpc({"jsonrpc": "2.0", "id": 2, "method": "tools/list", "params": {}})
+          names = [t["name"] for t in tools["result"]["tools"]]
+          for req_tool in ("auditradar_scan_url", "auditradar_scan_repo", "auditradar_check_email", "auditradar_check_152fz", "auditradar_lookup_cve", "auditradar_radar_trending", "auditradar_status"):
+              assert req_tool in names, f"Missing {req_tool} in {names}"
+          print("CI_OK tools=", names)
+          PY
