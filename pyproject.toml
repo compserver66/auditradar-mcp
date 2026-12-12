@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "auditradar-mcp"
-version = "1.0.0"
-description = "Official zero-dependency Model Context Protocol (MCP) server for AuditRadar — scan websites, vibe-coded apps, GitHub repos, and live CISA KEV / EPSS / FSTEC BDU threats directly from Cursor, Claude Desktop, and Windsurf."
+version = "1.1.0"
+description = "Official zero-dependency Model Context Protocol (MCP) server for AuditRadar — scan websites, vibe-coded apps, GitHub repos, email SPF/DKIM/DMARC/DNSBL, 152-FZ compliance, and 570K+ CISA KEV / EPSS / FSTEC BDU / Wordfence CVEs directly from Cursor, Claude Desktop, and Windsurf."
 readme = "README.md"
 license = { text = "MIT" }
 requires-python = ">=3.10"
